@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "AMZN_Report"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1e870c9b-fbd4-4610-9856-7920fd6cddfc"
+  }
+}

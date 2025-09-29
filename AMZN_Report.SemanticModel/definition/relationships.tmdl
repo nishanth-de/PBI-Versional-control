@@ -1,0 +1,5 @@
+relationship c42d4015-6e25-4dfa-a097-5e6ed191dd59
+	joinOnDateBehavior: datePartOnly
+	fromColumn: AMZN.Date
+	toColumn: LocalDateTable_62fbe1c4-f3eb-49c8-8f49-1375b0d42f9f.Date
+
